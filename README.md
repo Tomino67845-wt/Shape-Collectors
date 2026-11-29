@@ -16,11 +16,17 @@ Mine
 
 ## Informations
 There is a shop merchant and a sell merchant.
+
 You can get mutations which are displayed on a board in the game.
+
 There are 3 different shapes you can get: Triangle, Circle and Square being the rarest one
+
 List of Pickaxes: Rusty Pickaxe (starter), Bronze Pickaxe, Iron Pickaxe, Titanium Pickaxe and Crystal Pickaxe
+
 There is an ore that only the titanium pickaxe or better can mine.
+
 If you go to a white and blue glowing tree there is the best pickaxe that costs 5000
+
 No extra controls added except pressing E to the proximity prompts
 
 
