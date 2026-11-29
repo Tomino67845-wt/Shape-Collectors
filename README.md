@@ -11,7 +11,9 @@ Mine
 
 ## Commands so you dont have to grind for eternity:
 /67admin67
+
 /wipe Username
+
 /coins your desired number
 
 ## Informations
